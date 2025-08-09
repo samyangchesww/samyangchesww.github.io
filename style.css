@@ -1,0 +1,168 @@
+* {
+    text-decoration: none;
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Open Sans' ,sans-serif;
+}
+
+.wrapper {
+    width: 1100px;
+    margin: auto;
+    position: relative;
+}
+
+.logo a {
+    font-size: 50px;
+    font-weight: 800;
+    float: left;
+    font-family: courier;
+    color: #8C530D;
+}
+
+.menu {
+    float: right;
+}
+
+nav {
+    width: 100%;
+    margin: auto;
+    display: flex;
+    line-height: 80px;
+    position: sticky;
+    position: -webkit-sticky;
+    top: 0;
+    background: #D9C2A7;
+    z-index: 1;
+    border-bottom: 1px solid #8C530D;
+}
+
+nav ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+nav ul li {
+    float: left;
+}
+
+nav ul li a {
+    color: black;
+    font-weight: bold;
+    text-align: center;
+    padding: 0px 16px 0px 16px;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+section {
+    margin: auto;
+    display: flex;
+    margin-bottom: 50px;
+}
+
+.kolom {
+    margin-top: 50px;
+    margin bottom: 50px;
+}
+
+.kolom .deskripsi {
+    font-size: 20px;
+    font-weight: bold;
+    font-family: 'comic sans ms';
+    color: #8C530D;
+}
+
+h2 {
+    font-family: 'comic sans ms';
+    font-weight: 800;
+    font-size: 45px;
+    margin-bottom: 20px;
+    color: #8C530D;
+    width: 100%;
+    line-height: 50px;
+}
+
+a.tbl-coklat {
+    background: #8C530D;
+    border-radius: 20px;
+    margin-top: 20px;
+    padding: 15px 20px 15px 20px;
+    color: #D9C2A7;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+a.tbl-coklat:hover {
+    background: #D9AB82;
+    text-decoration: none;
+}
+
+.tengah {
+    text-align: center;
+    width: 100%;
+}
+
+.skills-list {
+    width: 100%;
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.kartu-list {
+    width: 20%;
+    margin: 0 auto;
+}
+
+.kartu-list img {
+    width: 80%;
+    border-radius: 50%;
+}
+
+.kartu-list p {
+    font-family: 'comic sans ms';
+    font-weight: 800;
+    font-size: 25px;
+    text-align: center;
+    color: #8C530D;
+}
+
+#contact {
+    background-color: #BFBFBF;
+    padding: 50px 0;
+}
+
+.footer {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start; /* mulai dari kiri */
+    align-items: flex-start;
+    text-align: left; /* teks rata kiri */
+}
+
+.footer-section {
+    width: 20%;
+    padding: 10px;
+    text-align: left;
+    margin: 0; /* jangan auto center */
+}
+
+h3 {
+    font-family: 'Comic Sans MS', cursive;
+    font-weight: 800;
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: #8C530D;
+    line-height: 50px;
+}
